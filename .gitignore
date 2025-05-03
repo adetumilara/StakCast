@@ -2,7 +2,5 @@ target
 .snfoundry_cache/
 node_modules
 env
-.env.local
 ./env
-.env
-.env.production
+config.bat
